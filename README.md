@@ -33,7 +33,7 @@ Anyone can use it. Anyone can take it. And it's 100% free. Always.
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Opus-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Opus" />
-  <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logoColor=white" alt="Qwen" />
+  <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen" />
   <img src="https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS" />
   <img src="https://img.shields.io/badge/Open_Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 </p>
