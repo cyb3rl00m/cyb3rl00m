@@ -40,21 +40,14 @@ Anyone can use it. Anyone can take it. And it's 100% free. Always.
 
 ## 📦 My Projects
 
-<p align="center">
-  <a href="https://github.com/cyb3rl00m/crash-inspector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=crash-inspector&theme=tokyonight&hide_border=true" alt="crash-inspector" /></a>
-  <a href="https://github.com/cyb3rl00m/uninstaller"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=uninstaller&theme=tokyonight&hide_border=true" alt="uninstaller" /></a>
-  <a href="https://github.com/cyb3rl00m/safe-disk-cleaner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=safe-disk-cleaner&theme=tokyonight&hide_border=true" alt="safe-disk-cleaner" /></a>
-  <a href="https://github.com/cyb3rl00m/prune-debloater"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=prune-debloater&theme=tokyonight&hide_border=true" alt="prune-debloater" /></a>
-  <a href="https://github.com/cyb3rl00m/startup-manager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=startup-manager&theme=tokyonight&hide_border=true" alt="startup-manager" /></a>
-  <a href="https://github.com/cyb3rl00m/widget-studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=widget-studio&theme=tokyonight&hide_border=true" alt="widget-studio" /></a>
-  <a href="https://github.com/cyb3rl00m/nacre"><img src="https://github-readme-stats.vercel.app/api/pin/?username=cyb3rl00m&repo=nacre&theme=tokyonight&hide_border=true" alt="nacre" /></a>
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=cyb3rl00m&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cyb3rl00m&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+<p>
+  <a href="https://github.com/cyb3rl00m/crash-inspector"><img src="https://img.shields.io/badge/crash--inspector-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="crash-inspector" /></a>
+  <a href="https://github.com/cyb3rl00m/uninstaller"><img src="https://img.shields.io/badge/uninstaller-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="uninstaller" /></a>
+  <a href="https://github.com/cyb3rl00m/safe-disk-cleaner"><img src="https://img.shields.io/badge/safe--disk--cleaner-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="safe-disk-cleaner" /></a>
+  <a href="https://github.com/cyb3rl00m/prune-debloater"><img src="https://img.shields.io/badge/prune--debloater-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="prune-debloater" /></a>
+  <a href="https://github.com/cyb3rl00m/startup-manager"><img src="https://img.shields.io/badge/startup--manager-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="startup-manager" /></a>
+  <a href="https://github.com/cyb3rl00m/widget-studio"><img src="https://img.shields.io/badge/widget--studio-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="widget-studio" /></a>
+  <a href="https://github.com/cyb3rl00m/nacre"><img src="https://img.shields.io/badge/nacre-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="nacre" /></a>
 </p>
 
 ---
