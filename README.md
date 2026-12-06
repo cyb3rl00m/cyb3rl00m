@@ -14,7 +14,7 @@ Anyone can use it. Anyone can take it. And it's 100% free. Always.
 ## 🧑‍💻 About Me
 
 - 🎓 **5-year diploma in Application Programming**
-- 🤖 **AI enthusiast**: big fan of **Claude Opus** and **DeepSeek V4 Flash**
+- 🤖 **AI enthusiast**: big fan of **Claude Opus** and **Qwen**
 - 🐧 Daily driver: **CachyOS Linux**
 - ❤️ Open source software fan: I build Linux desktop tools that are free for everyone
 
@@ -33,7 +33,7 @@ Anyone can use it. Anyone can take it. And it's 100% free. Always.
 
 <p>
   <img src="https://img.shields.io/badge/Claude_Opus-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Opus" />
-  <img src="https://img.shields.io/badge/DeepSeek_V4_Flash-4D6BFE?style=for-the-badge&logoColor=white" alt="DeepSeek V4 Flash" />
+  <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logoColor=white" alt="Qwen" />
   <img src="https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="CachyOS" />
   <img src="https://img.shields.io/badge/Open_Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 </p>
