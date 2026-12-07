@@ -18,6 +18,15 @@ Anyone can use it. Anyone can take it. And it's 100% free. Always.
 - 🐧 Daily driver: **CachyOS Linux**
 - ❤️ Open source software fan: I build Linux desktop tools that are free for everyone
 
+## 🎓 Certification
+
+<a href="assets/diploma.jpg"><img src="https://img.shields.io/badge/Certified-Applied_Programmer-0E7C66?style=for-the-badge&logo=bookstack&logoColor=white" alt="Certified Applied Programmer" /></a>
+
+**Certificate of Professional Qualification: Applied Programmer** (3rd degree, Applied Programming)<br>
+Bulgarian Ministry of Education and Science · Professional High School of Electrical Engineering · 2026 · State exam: Very Good (4.93)
+
+<a href="assets/diploma.jpg"><img src="assets/diploma.jpg" alt="Certificate of Professional Qualification (redacted English translation)" width="260" /></a>
+
 ## 🛠️ Languages I've Learned
 
 <p>
