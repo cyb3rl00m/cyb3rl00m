@@ -7,7 +7,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3FB950&center=true&vCenter=true&width=600&lines=Application+Programmer;AI+Enthusiast;Open+Source+Fan;Powered+by+CachyOS+%F0%9F%90%A7" alt="Typing intro" />
 
 **I make and maintain free, open source software for anyone to use.**<br>
-Anyone can use it. Anyone can take it. And it's 100% free. Always.
+
 
 <img src="assets/divider.svg" alt="" width="100%" />
 
