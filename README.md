@@ -44,7 +44,7 @@ Bulgarian Ministry of Education and Science · Professional High School of Elect
 
 <img src="https://img.shields.io/badge/Claude_Opus-0D1F17?style=for-the-badge&logo=claude&logoColor=3FB950" alt="Claude Opus" />
 <img src="https://img.shields.io/badge/Qwen-0D1F17?style=for-the-badge&logo=qwen&logoColor=3FB950" alt="Qwen" />
-<img src="https://img.shields.io/badge/CachyOS-0D1F17?style=for-the-badge&logo=archlinux&logoColor=3FB950" alt="CachyOS" />
+<img src="https://img.shields.io/badge/CachyOS-0D1F17?style=for-the-badge&logo=archlinux&logoColor=3FB950" alt="Arch Linux" />
 <img src="https://img.shields.io/badge/Open_Source-0D1F17?style=for-the-badge&logo=opensourceinitiative&logoColor=3FB950" alt="Open Source" />
 
 <img src="assets/divider.svg" alt="" width="100%" />
