@@ -1,6 +1,6 @@
 # Cyb3rLoom
 
-**Application Programmer · Developer of [Nylovo](https://ko-fi.com/nylovo)**
+**Application Programmer · Developer of [Nylovo](https://cyb3rl00m.github.io/nylovo/)**
 
 <a href="https://ko-fi.com/nylovo"><img src="https://img.shields.io/badge/Donate-Ko--fi-FF5E5B?style=flat-square&logo=kofi&logoColor=white" alt="Donate on Ko-fi" /></a>
 
@@ -11,7 +11,7 @@
 | | |
 |---|---|
 | **Education** | 5-year professional programme in Applied Programming |
-| **Product** | Developer of [Nylovo](https://ko-fi.com/nylovo), an Android and macOS companion app |
+| **Product** | Developer of [Nylovo](https://cyb3rl00m.github.io/nylovo/), an Android and macOS companion app |
 | **Hobby** | Building free, open source software |
 | **Specialisation** | Linux desktop utilities, system tooling, Android applications |
 | **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=databricks&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> |
