@@ -19,7 +19,9 @@
 **Certificate of Professional Qualification: Applied Programmer**  
 Third degree of professional qualification, specialty Applied Programming  
 Ministry of Education and Science, Republic of Bulgaria · Professional High School of Electrical Engineering · 2026  
-State examination result: Very Good (4.93 / 6.00) · [View certificate](assets/diploma.jpg)
+State examination result: Very Good (4.93 / 6.00)
+
+<a href="assets/diploma.jpg"><img src="assets/diploma.jpg" alt="Certificate of Professional Qualification (redacted English translation)" width="300" /></a>
 
 ### Projects
 
